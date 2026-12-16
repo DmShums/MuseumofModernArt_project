@@ -136,3 +136,8 @@ There are two already manipulated datasets uploaded on this repo:
 
 ## 4. How do MoMA's artists and artworks cluster by historical era, acquisition period, and medium?
   - possible follow-up question: What do those clusters reveal about shifts in collecting practices and female representation over time
+## 5. (exploratory) temporal analysis: Acquisition practices across departments over time
+- exploratory approach: can we identify acquisition patterns (continual acquisitions or peaks ('catch-up') of acquiring art by women)? Are there different patterns across departments?
+- using KNIME to filter, calculate and visualise results
+- current state: started out experimenting in KNIME (which nodes to use and which settings to choose)
+
