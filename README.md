@@ -1,16 +1,28 @@
-# dds_moma
+# Doing Data Science Group 6: The Museum of Modern Art (MoMA) collection data
 
 ---
 
-**DATA**
+## DATA
 
-(source: )
-- 2 csv files containing details on MoMA artworks and artists
+Original datasets can be downloaded here: https://github.com/museumofmodernart/collection
+The original data consists of two files: artworks.csv and artists.csv
 
-**1. artists.csv**
-(downloaded: 
+There are two already manipulated datasets uploaded on this repo: 
+1. An unnested/merged version of the artworks data: artworks_merged.csv
+2. An cleaned version of the unnessted data for the goal of clustering it: artworks_prep.csv
 
-    features: ConstituentID, DisplayName, ArtistBio, Nationality, Gender, BeginDate, EndDate, Wiki QID, ULAN
+### artists.csv
+
+**Features:** 
+ - ConstituentID, 
+ - DisplayName,
+ - ArtistBio,
+ - Nationality,
+ - Gender,
+ - BeginDate,
+ - EndDate,
+ - Wiki QID,
+ - ULAN
 
     16,018 artists listed
     2,864 of which have no missing data
@@ -24,10 +36,39 @@
     0.0% miss BeginDate
     0.0% miss EndDate
 
-**2. artworks.csv**
-(downloaded: 
+## artworks.csv
 
-   features: Title, Artist, ConstituentID, ArtistBio, Nationality, BeginDate, EndDate, Gender, Date, Medium, Dimensions, CreditLine, AccessionNumber, Classification, Department, DateAcquired, Cataloged, ObjectID, URL, ImageURL, OnView, Circumference (cm), Depth (cm), Diameter (cm), Height (cm), Length (cm), Weight (kg), Width (cm), Seat Height (cm), Duration (sec.)
+ **Features:** 
+   - Title,
+   - Artist,
+   - ConstituentID,
+   - ArtistBio,
+   - Nationality,
+   - BeginDate,
+   - EndDate,
+   - Gender,
+   - Date,
+   - Medium,
+   - Dimensions,
+   - CreditLine,
+   - AccessionNumber,
+   - Classification,
+   - Department,
+   - DateAcquired,
+   - Cataloged,
+   - ObjectID,
+   - URL,
+   - ImageURL,
+   - OnView,
+   - Circumference (cm),
+   - Depth (cm),
+   - Diameter (cm),
+   - Height (cm),
+   - Length (cm),
+   - Weight (kg),
+   - Width (cm),
+   - Seat Height (cm),
+   - Duration (sec.)
 
   161,039 artworks listed
   0 of which have all data
