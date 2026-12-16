@@ -119,20 +119,26 @@ There are two already manipulated datasets uploaded on this repo:
 - merged on ConstituentID
 
 ### artworks_prep
+- data cleaning: unneeded columns removed (dimensions such as seat height or circumference), text standardised (consistent case, with extra spaces removed), gender categories sorted into MALE / FEMALE / DIVERSE, years extracted from free-text dates (creation year, acquisition year), hidden missing values: birth and death year 0 converted to missing, false missing values for nationality, empty nationality ≠ missing (artists with several nationalities), placeholder names for unknown artists, groups and organisations flagging, sizes of 0 for all categories recorded as missing, calculate lifespan, flag single artist archives to consider the possible skew they might give on the models
 
 ---
 
 # QUESTIONS 
 
-## 1. Relationship between artwork size / duration and artist gender
+## 1. (exploratory/cancelled) Relationship between artwork size / duration and artist gender
   - a preliminary data exploration showed works by women to be larger in almost every class (median ratios of up to 2.29×), but most   differences disappeared once controlled for creation period, technique and individual artists, leaving only a modest gap in photographs (about 1.3×, p = 0.016) and no overall pattern
 
-## 2. Can we predict an artist's gender from the work's metadata?
+## 2. (exploratory/cancelled) Can we predict an artist's gender from the work's metadata?
   - in preliminary exploration (with a decision tree trained on one work per artist) reached only Cohen's Kappa of 0.16, relied almost entirely on creation year, acquisition year and department
 
-- When and how has MoMA's acquisition strategy been catching up on women artists?
+## 3. When and how has MoMA's acquisition strategy been catching up on women artists?
+→ when we tried to predict an artist's gender from the metadata, the decision tree worked weakly (see above)
+almost all of its decisions were based on _when_ a work was made and when MoMA _acquired_ it
+ → the tree classified even older works as being by women when MoMA had acquired them after ~2010 
+ 
+so we pivoted the question to: when MoMA started collecting them instead of what distinguishes works by women
 
-## 3. Cluster: missing values & gender from (male vs. female clusters)
+## 4. Cluster: missing values & gender from (male vs. female clusters)
 
 ### Preliminary results
 
@@ -158,9 +164,10 @@ There are two already manipulated datasets uploaded on this repo:
     - Silhouette score is very high, probably because of the binary data 
     - cluster 1 and 7 are very similar except for the lifespan, so prbabaly a group of people without digitalised pictures but one part is still alive 
 
-## 4. How do MoMA's artists and artworks cluster by historical era, acquisition period, and medium?
+## 5. How do MoMA's artists and artworks cluster by historical era, acquisition period, and medium?
   - possible follow-up question: What do those clusters reveal about shifts in collecting practices and female representation over time
-## 5. (exploratory) temporal analysis: Acquisition practices across departments over time
+
+## 6. (exploratory) temporal analysis: Acquisition practices across departments over time
 - exploratory approach: can we identify acquisition patterns (continual acquisitions or peaks ('catch-up') of acquiring art by women)? Are there different patterns across departments?
 - using KNIME to filter, calculate and visualise results
 - current state: started out experimenting in KNIME (which nodes to use and which settings to choose)
