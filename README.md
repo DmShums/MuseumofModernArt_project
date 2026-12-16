@@ -24,17 +24,18 @@ There are two already manipulated datasets uploaded on this repo:
  - Wiki QID,
  - ULAN
 
-    16,018 artists listed
-    2,864 of which have no missing data
-    81.7% miss ULAN
-    79.7% miss Wiki QID
-    20.6% miss Gender
-    15.5% miss Nationality
-    13.5% miss ArtistBio
-    0.0% miss ConstituentID
-    0.0% miss DisplayName
-    0.0% miss BeginDate
-    0.0% miss EndDate
+**Number of observations:** 16,018 artists listed
+**Number of complete observations:** 2,864 of which have no missing data
+**Missing data per variable (percentage)**
+ 81.7% miss ULAN
+ 79.7% miss Wiki QID
+ 20.6% miss Gender
+ 15.5% miss Nationality
+ 13.5% miss ArtistBio
+ 0.0% miss ConstituentID
+ 0.0% miss DisplayName
+ 0.0% miss BeginDate
+ 0.0% miss EndDate
 
 ## artworks.csv
 
