@@ -134,6 +134,30 @@ There are two already manipulated datasets uploaded on this repo:
 
 ## 3. Cluster: missing values & gender from (male vs. female clusters)
 
+### Preliminary results
+
+- Cramer's V shows asssociation between missing values and gender
+- Clutserprofiles: 
+    1. all data available except lifespan. This must be all living people with otherwise very complete data. 
+    2. basically only complete data
+    3. only ImageURL is missing, meaning work is not digitalised 
+    4. DateAcquired, ImageURL (each 100 %), Medium 23 %, Date 17 % -> Date, Aquired Date and parts of the title are missing. -> provinience difficult 
+    5. Nationality, BeginDate (100 %), ImageURL 49 % -> Personal data is missing 
+    6. Medium, ImageURL (100 %) -> Medium and digitalised picture is missing 
+    7. lifespan, ImageURL (100 %) -> lifespan and digitalised picture is missing
+- Cluster 2 and 3 make up around 60% of the data and just differ in the availability of ImageURL
+- three main dimensions: 
+    - Picture, 
+    - personal data, 
+    - picture data 
+- Gender distribution
+    - Unknown (64,2 % in Cluster 5): If the gender is missing so does nationality and birth year.That means that overall personal data is missing. This seems to be the highest factor in the Cramer's V.
+    - Female vs. Male: Women are more present in Cluster 1 (33,7 % vs. 16,3 %) and 2 (43,6 % vs. 40,9 %), Men are more present in cluster 3 (29,3 % vs. 7,8 %) and 6 (5,1 % vs. 1,1 %). That means that works painted by men are missing the digitalised picture whereas women are missing lifespan. women have more complete data. 
+    - Divers: just 66 cases and are only present in gropu 1 and 7. results rather weak.
+- Limitations: 
+    - Silhouette score is very high, probably because of the binary data 
+    - cluster 1 and 7 are very similar except for the lifespan, so prbabaly a group of people without digitalised pictures but one part is still alive 
+
 ## 4. How do MoMA's artists and artworks cluster by historical era, acquisition period, and medium?
   - possible follow-up question: What do those clusters reveal about shifts in collecting practices and female representation over time
 ## 5. (exploratory) temporal analysis: Acquisition practices across departments over time
