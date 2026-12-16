@@ -126,7 +126,18 @@ There are two already manipulated datasets uploaded on this repo:
 # QUESTIONS 
 
 ## 1. (exploratory/cancelled) Relationship between artwork size / duration and artist gender
+
+| class      | unit | n_female | n_male | median_female | median_male | IQR_female | IQR_male | ratio_f/m  |
+| ---------- | ---- | -------- | ------ | ------------- | ----------- | ---------- | -------- | ---------- |
+| Photograph | cm²  | 4841     | 19064  | 830.06        | 649.99      | 1654.08    | 832.48   | ***1.28*** |
+| Print      | cm²  | 6233     | 22387  | 824.98        | 1239.30     | 1771.51    | 2192.70  | ***0.67*** |
+| Drawing    | cm²  | 2442     | 10765  | 1193.95       | 975.04      | 2216.43    | 2228.36  | ***1.22*** |
+| Painting   | cm²  | 342      | 2058   | 12204.85      | 10386.93    | 33636.91   | 24052.16 | ***1.18*** |
+| Video      | sec  | 348      | 1019   | 643.00        | 389.00      | 1260.00    | 1440.00  | ***1.65*** | 
+| Sculpture  | cm²  | 245      | 1276   | 8326.54       | 3636.06     | 22781.96   | 14078.47 | ***2.29*** | 
+
   - a preliminary data exploration showed works by women to be larger in almost every class (median ratios of up to 2.29×), but most   differences disappeared once controlled for creation period, technique and individual artists, leaving only a modest gap in photographs (about 1.3×, p = 0.016) and no overall pattern
+
 
 ## 2. (exploratory/cancelled) Can we predict an artist's gender from the work's metadata?
   - in preliminary exploration (with a decision tree trained on one work per artist) reached only Cohen's Kappa of 0.16, relied almost entirely on creation year, acquisition year and department
